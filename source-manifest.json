@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "title": "Laval emblématique",
+  "date": "2026-12-04",
+  "files": [
+    {
+      "filename": "Laval-emblematique-Projet-complet.zip",
+      "bytes": 118401984,
+      "sha256": "c762ed492f18c36cf031e4e44634d97a5e46342b6689294410a070bf06da276f",
+      "library_version": "2"
+    }
+  ],
+  "primary_archive": "Laval-emblematique-Projet-complet.zip",
+  "entrypoint": "visite.py"
+}
